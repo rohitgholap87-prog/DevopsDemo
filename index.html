@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyBite | Delicious Food Delivered</title>
+    <meta name="description" content="Discover delicious food, fresh ingredients and amazing meals at TastyBite.">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍴</span> Tasty<span>Bite.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-button" id="cartButton">
+                🛒 Cart <span id="cartCount">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">FRESH FOOD. HAPPY LIFE.</span>
+                    <h1>Delicious Food,<br>Made With <span>Love.</span></h1>
+                    <p>
+                        Experience the perfect combination of fresh ingredients,
+                        authentic flavours and unforgettable taste.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">Explore Menu →</a>
+                        <a href="#about" class="btn btn-outline">Discover More</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div><strong>15K+</strong><small>Happy Customers</small></div>
+                        <div><strong>50+</strong><small>Delicious Dishes</small></div>
+                        <div><strong>4.9★</strong><small>Customer Rating</small></div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&auto=format&fit=crop&q=85" alt="Fresh healthy food bowl">
+                    <div class="floating-card">
+                        <span>⭐ 4.9/5</span>
+                        <small>Loved by foodies!</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features container">
+            <div class="feature">
+                <span>🥗</span>
+                <div><h3>Fresh Ingredients</h3><p>Always fresh and healthy</p></div>
+            </div>
+            <div class="feature">
+                <span>👨‍🍳</span>
+                <div><h3>Expert Chefs</h3><p>Made with passion</p></div>
+            </div>
+            <div class="feature">
+                <span>🚚</span>
+                <div><h3>Fast Delivery</h3><p>At your doorstep</p></div>
+            </div>
+            <div class="feature">
+                <span>❤️</span>
+                <div><h3>Made With Love</h3><p>Quality in every bite</p></div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&auto=format&fit=crop&q=85" alt="Chef preparing delicious food">
+                    <div class="experience-card">
+                        <strong>10+</strong>
+                        <span>Years of<br>Experience</span>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <span class="eyebrow">ABOUT TASTYBITE</span>
+                    <h2>We Make Every Meal <span>Special.</span></h2>
+                    <p>
+                        At TastyBite, we believe good food brings people together.
+                        Our chefs carefully select fresh ingredients and prepare
+                        every dish with creativity, love and attention to detail.
+                    </p>
+                    <p>
+                        From quick bites to hearty meals, we make every moment
+                        delicious.
+                    </p>
+                    <a href="#menu" class="btn btn-primary">Discover Our Food →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">OUR SPECIAL MENU</span>
+                    <h2>Explore Our <span>Delicious Food</span></h2>
+                    <p>Freshly prepared favourites, just for you.</p>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All Food</button>
+                    <button class="filter-btn" data-category="pizza">Pizza</button>
+                    <button class="filter-btn" data-category="burger">Burgers</button>
+                    <button class="filter-btn" data-category="pasta">Pasta</button>
+                    <button class="filter-btn" data-category="salad">Salads</button>
+                </div>
+
+                <div class="food-grid" id="foodGrid">
+                    <!-- Products are rendered by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer -->
+        <section class="offer-section section-padding" id="offers">
+            <div class="container offer-content">
+                <div>
+                    <span class="eyebrow">LIMITED TIME OFFER</span>
+                    <h2>Get 30% OFF<br>Your First Order!</h2>
+                    <p>Enjoy something delicious today. Use the code below at checkout.</p>
+                    <div class="coupon" id="couponCode">TASTY30</div>
+                    <button class="btn btn-light" id="copyCoupon">Copy Coupon Code</button>
+                </div>
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=85" alt="Delicious pizza">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">CUSTOMER LOVE</span>
+                    <h2>What People <span>Say About Us</span></h2>
+                    <p>Good food creates great memories.</p>
+                </div>
+
+                <div class="testimonial-grid">
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Amazing food and beautiful presentation. Everything was fresh and delicious!"</p>
+                        <div class="customer">
+                            <div class="avatar">A</div>
+                            <div><strong>Alex Morgan</strong><small>Food Lover</small></div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"One of my favourite places! The quality, taste and service are absolutely wonderful."</p>
+                        <div class="customer">
+                            <div class="avatar">S</div>
+                            <div><strong>Sarah Wilson</strong><small>Regular Customer</small></div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Great variety and excellent flavours. I would definitely recommend TastyBite."</p>
+                        <div class="customer">
+                            <div class="avatar">J</div>
+                            <div><strong>James Carter</strong><small>Happy Customer</small></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter section-padding" id="contact">
+            <div class="container newsletter-content">
+                <span class="eyebrow">STAY CONNECTED</span>
+                <h2>Get Delicious Updates!</h2>
+                <p>Subscribe to receive exclusive offers and exciting food updates.</p>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="emailInput" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe →</button>
+                </form>
+                <p id="newsletterMessage" class="newsletter-message"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="logo footer-logo">🍴 Tasty<span>Bite.</span></a>
+                <p>Good food, great taste and unforgettable experiences. Made fresh, served with love.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#offers">Offers</a>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p>📍 Mumbai, India</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉ hello@tastybite.com</p>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 TastyBite. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart 🛒</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty. Add something delicious!</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutButton">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
